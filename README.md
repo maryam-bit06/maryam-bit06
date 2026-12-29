@@ -52,10 +52,16 @@ I enjoy learning new technologies, solving problems, and turning ideas into prac
 
 Here are some of the projects I've worked on:
 
-- 🎓 **Student Management System** – A project focused on managing student information.
-- 🚗 **Car Rental Application** – A web application for managing car rentals.
-- 📱 **EST Mobile** – A mobile application developed with Flutter.
-- ⚽ **Laâyoune Foot** – A football field booking application.
+
+### 📱 EST Mobile
+A mobile application developed using Flutter, focused on student-related services and information.
+
+### 📚 Catalogue Raouafid
+A digital catalogue project for construction materials.
+
+---
+
+⭐ More projects coming soon!
 
 Explore my repositories to discover more of my work!
 
